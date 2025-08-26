@@ -1,4 +1,4 @@
-# Gistal
+# Brevite
 
 A text summarization tool that uses both local (Ollama) and cloud (GROQ) AI models to generate summaries.
 
